@@ -1,0 +1,341 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\karim\\source\\repos\\CBM\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0EE46D37-44AA-43F8-8F32-BD7829DA9310}|CBM\\CBM.csproj|c:\\users\\karim\\source\\repos\\cbm\\cbm\\dtos\\addnewcustomerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EE46D37-44AA-43F8-8F32-BD7829DA9310}|CBM\\CBM.csproj|solutionrelative:cbm\\dtos\\addnewcustomerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EE46D37-44AA-43F8-8F32-BD7829DA9310}|CBM\\CBM.csproj|c:\\users\\karim\\source\\repos\\cbm\\cbm\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EE46D37-44AA-43F8-8F32-BD7829DA9310}|CBM\\CBM.csproj|solutionrelative:cbm\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EE46D37-44AA-43F8-8F32-BD7829DA9310}|CBM\\CBM.csproj|c:\\users\\karim\\source\\repos\\cbm\\cbm\\repos\\customerrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EE46D37-44AA-43F8-8F32-BD7829DA9310}|CBM\\CBM.csproj|solutionrelative:cbm\\repos\\customerrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EE46D37-44AA-43F8-8F32-BD7829DA9310}|CBM\\CBM.csproj|c:\\users\\karim\\source\\repos\\cbm\\cbm\\dtos\\getbyidmovieswithhall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EE46D37-44AA-43F8-8F32-BD7829DA9310}|CBM\\CBM.csproj|solutionrelative:cbm\\dtos\\getbyidmovieswithhall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EE46D37-44AA-43F8-8F32-BD7829DA9310}|CBM\\CBM.csproj|c:\\users\\karim\\source\\repos\\cbm\\cbm\\dtos\\getcustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EE46D37-44AA-43F8-8F32-BD7829DA9310}|CBM\\CBM.csproj|solutionrelative:cbm\\dtos\\getcustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EE46D37-44AA-43F8-8F32-BD7829DA9310}|CBM\\CBM.csproj|c:\\users\\karim\\source\\repos\\cbm\\cbm\\dtos\\addnewhalldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EE46D37-44AA-43F8-8F32-BD7829DA9310}|CBM\\CBM.csproj|solutionrelative:cbm\\dtos\\addnewhalldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EE46D37-44AA-43F8-8F32-BD7829DA9310}|CBM\\CBM.csproj|c:\\users\\karim\\source\\repos\\cbm\\cbm\\dtos\\addnewmoviedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EE46D37-44AA-43F8-8F32-BD7829DA9310}|CBM\\CBM.csproj|solutionrelative:cbm\\dtos\\addnewmoviedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EE46D37-44AA-43F8-8F32-BD7829DA9310}|CBM\\CBM.csproj|c:\\users\\karim\\source\\repos\\cbm\\cbm\\dtos\\ticketdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EE46D37-44AA-43F8-8F32-BD7829DA9310}|CBM\\CBM.csproj|solutionrelative:cbm\\dtos\\ticketdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EE46D37-44AA-43F8-8F32-BD7829DA9310}|CBM\\CBM.csproj|c:\\users\\karim\\source\\repos\\cbm\\cbm\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EE46D37-44AA-43F8-8F32-BD7829DA9310}|CBM\\CBM.csproj|solutionrelative:cbm\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EE46D37-44AA-43F8-8F32-BD7829DA9310}|CBM\\CBM.csproj|c:\\users\\karim\\source\\repos\\cbm\\cbm\\irepos\\icustomerrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EE46D37-44AA-43F8-8F32-BD7829DA9310}|CBM\\CBM.csproj|solutionrelative:cbm\\irepos\\icustomerrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EE46D37-44AA-43F8-8F32-BD7829DA9310}|CBM\\CBM.csproj|c:\\users\\karim\\source\\repos\\cbm\\cbm\\irepos\\imovierepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EE46D37-44AA-43F8-8F32-BD7829DA9310}|CBM\\CBM.csproj|solutionrelative:cbm\\irepos\\imovierepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EE46D37-44AA-43F8-8F32-BD7829DA9310}|CBM\\CBM.csproj|c:\\users\\karim\\source\\repos\\cbm\\cbm\\irepos\\ihallrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EE46D37-44AA-43F8-8F32-BD7829DA9310}|CBM\\CBM.csproj|solutionrelative:cbm\\irepos\\ihallrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EE46D37-44AA-43F8-8F32-BD7829DA9310}|CBM\\CBM.csproj|c:\\users\\karim\\source\\repos\\cbm\\cbm\\controllers\\moviecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EE46D37-44AA-43F8-8F32-BD7829DA9310}|CBM\\CBM.csproj|solutionrelative:cbm\\controllers\\moviecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EE46D37-44AA-43F8-8F32-BD7829DA9310}|CBM\\CBM.csproj|c:\\users\\karim\\source\\repos\\cbm\\cbm\\controllers\\hallcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EE46D37-44AA-43F8-8F32-BD7829DA9310}|CBM\\CBM.csproj|solutionrelative:cbm\\controllers\\hallcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EE46D37-44AA-43F8-8F32-BD7829DA9310}|CBM\\CBM.csproj|c:\\users\\karim\\source\\repos\\cbm\\cbm\\repos\\movierepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EE46D37-44AA-43F8-8F32-BD7829DA9310}|CBM\\CBM.csproj|solutionrelative:cbm\\repos\\movierepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EE46D37-44AA-43F8-8F32-BD7829DA9310}|CBM\\CBM.csproj|c:\\users\\karim\\source\\repos\\cbm\\cbm\\dtos\\halldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EE46D37-44AA-43F8-8F32-BD7829DA9310}|CBM\\CBM.csproj|solutionrelative:cbm\\dtos\\halldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EE46D37-44AA-43F8-8F32-BD7829DA9310}|CBM\\CBM.csproj|c:\\users\\karim\\source\\repos\\cbm\\cbm\\dtos\\moviedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EE46D37-44AA-43F8-8F32-BD7829DA9310}|CBM\\CBM.csproj|solutionrelative:cbm\\dtos\\moviedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EE46D37-44AA-43F8-8F32-BD7829DA9310}|CBM\\CBM.csproj|c:\\users\\karim\\source\\repos\\cbm\\cbm\\repos\\hallrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EE46D37-44AA-43F8-8F32-BD7829DA9310}|CBM\\CBM.csproj|solutionrelative:cbm\\repos\\hallrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EE46D37-44AA-43F8-8F32-BD7829DA9310}|CBM\\CBM.csproj|c:\\users\\karim\\source\\repos\\cbm\\cbm\\models\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EE46D37-44AA-43F8-8F32-BD7829DA9310}|CBM\\CBM.csproj|solutionrelative:cbm\\models\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EE46D37-44AA-43F8-8F32-BD7829DA9310}|CBM\\CBM.csproj|c:\\users\\karim\\source\\repos\\cbm\\cbm\\migrations\\20260518203114_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EE46D37-44AA-43F8-8F32-BD7829DA9310}|CBM\\CBM.csproj|solutionrelative:cbm\\migrations\\20260518203114_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 15,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\CBM\\CBM\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "CBM\\Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\CBM\\CBM\\Models\\Customer.cs",
+              "RelativeToolTip": "CBM\\Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T00:15:42.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GetByIdMoviesWithHall.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\CBM\\CBM\\Dtos\\GetByIdMoviesWithHall.cs",
+              "RelativeDocumentMoniker": "CBM\\Dtos\\GetByIdMoviesWithHall.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\CBM\\CBM\\Dtos\\GetByIdMoviesWithHall.cs",
+              "RelativeToolTip": "CBM\\Dtos\\GetByIdMoviesWithHall.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T19:43:37.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MovieController.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\CBM\\CBM\\Controllers\\MovieController.cs",
+              "RelativeDocumentMoniker": "CBM\\Controllers\\MovieController.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\CBM\\CBM\\Controllers\\MovieController.cs",
+              "RelativeToolTip": "CBM\\Controllers\\MovieController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T21:33:34.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IMovieRepo.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\CBM\\CBM\\IRepos\\IMovieRepo.cs",
+              "RelativeDocumentMoniker": "CBM\\IRepos\\IMovieRepo.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\CBM\\CBM\\IRepos\\IMovieRepo.cs",
+              "RelativeToolTip": "CBM\\IRepos\\IMovieRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T21:28:32.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MovieRepo.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\CBM\\CBM\\Repos\\MovieRepo.cs",
+              "RelativeDocumentMoniker": "CBM\\Repos\\MovieRepo.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\CBM\\CBM\\Repos\\MovieRepo.cs",
+              "RelativeToolTip": "CBM\\Repos\\MovieRepo.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAAB0AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T21:28:17.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "HallDto.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\CBM\\CBM\\Dtos\\HallDto.cs",
+              "RelativeDocumentMoniker": "CBM\\Dtos\\HallDto.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\CBM\\CBM\\Dtos\\HallDto.cs",
+              "RelativeToolTip": "CBM\\Dtos\\HallDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T21:26:57.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AddNewMovieDto.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\CBM\\CBM\\Dtos\\AddNewMovieDto.cs",
+              "RelativeDocumentMoniker": "CBM\\Dtos\\AddNewMovieDto.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\CBM\\CBM\\Dtos\\AddNewMovieDto.cs",
+              "RelativeToolTip": "CBM\\Dtos\\AddNewMovieDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T21:26:17.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "HallController.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\CBM\\CBM\\Controllers\\HallController.cs",
+              "RelativeDocumentMoniker": "CBM\\Controllers\\HallController.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\CBM\\CBM\\Controllers\\HallController.cs",
+              "RelativeToolTip": "CBM\\Controllers\\HallController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAABAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T21:22:16.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AddNewHallDto.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\CBM\\CBM\\Dtos\\AddNewHallDto.cs",
+              "RelativeDocumentMoniker": "CBM\\Dtos\\AddNewHallDto.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\CBM\\CBM\\Dtos\\AddNewHallDto.cs",
+              "RelativeToolTip": "CBM\\Dtos\\AddNewHallDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T21:17:54.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "HallRepo.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\CBM\\CBM\\Repos\\HallRepo.cs",
+              "RelativeDocumentMoniker": "CBM\\Repos\\HallRepo.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\CBM\\CBM\\Repos\\HallRepo.cs",
+              "RelativeToolTip": "CBM\\Repos\\HallRepo.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T21:17:41.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IHallRepo.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\CBM\\CBM\\IRepos\\IHallRepo.cs",
+              "RelativeDocumentMoniker": "CBM\\IRepos\\IHallRepo.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\CBM\\CBM\\IRepos\\IHallRepo.cs",
+              "RelativeToolTip": "CBM\\IRepos\\IHallRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T21:17:30.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TicketDto.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\CBM\\CBM\\Dtos\\TicketDto.cs",
+              "RelativeDocumentMoniker": "CBM\\Dtos\\TicketDto.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\CBM\\CBM\\Dtos\\TicketDto.cs",
+              "RelativeToolTip": "CBM\\Dtos\\TicketDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T21:06:27.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MovieDto.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\CBM\\CBM\\Dtos\\MovieDto.cs",
+              "RelativeDocumentMoniker": "CBM\\Dtos\\MovieDto.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\CBM\\CBM\\Dtos\\MovieDto.cs",
+              "RelativeToolTip": "CBM\\Dtos\\MovieDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T21:06:15.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GetCustomer.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\CBM\\CBM\\Dtos\\GetCustomer.cs",
+              "RelativeDocumentMoniker": "CBM\\Dtos\\GetCustomer.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\CBM\\CBM\\Dtos\\GetCustomer.cs",
+              "RelativeToolTip": "CBM\\Dtos\\GetCustomer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T21:05:47.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\CBM\\CBM\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "CBM\\Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\CBM\\CBM\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "CBM\\Controllers\\CustomerController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAAC0AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T20:39:57.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AddNewCustomerDto.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\CBM\\CBM\\Dtos\\AddNewCustomerDto.cs",
+              "RelativeDocumentMoniker": "CBM\\Dtos\\AddNewCustomerDto.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\CBM\\CBM\\Dtos\\AddNewCustomerDto.cs",
+              "RelativeToolTip": "CBM\\Dtos\\AddNewCustomerDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T20:37:43.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CustomerRepo.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\CBM\\CBM\\Repos\\CustomerRepo.cs",
+              "RelativeDocumentMoniker": "CBM\\Repos\\CustomerRepo.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\CBM\\CBM\\Repos\\CustomerRepo.cs",
+              "RelativeToolTip": "CBM\\Repos\\CustomerRepo.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAABAAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T20:35:41.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ICustomerRepo.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\CBM\\CBM\\IRepos\\ICustomerRepo.cs",
+              "RelativeDocumentMoniker": "CBM\\IRepos\\ICustomerRepo.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\CBM\\CBM\\IRepos\\ICustomerRepo.cs",
+              "RelativeToolTip": "CBM\\IRepos\\ICustomerRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T20:35:03.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20260518203114_first.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\CBM\\CBM\\Migrations\\20260518203114_first.cs",
+              "RelativeDocumentMoniker": "CBM\\Migrations\\20260518203114_first.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\CBM\\CBM\\Migrations\\20260518203114_first.cs",
+              "RelativeToolTip": "CBM\\Migrations\\20260518203114_first.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T20:31:15.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Ticket.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\CBM\\CBM\\Models\\Ticket.cs",
+              "RelativeDocumentMoniker": "CBM\\Models\\Ticket.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\CBM\\CBM\\Models\\Ticket.cs",
+              "RelativeToolTip": "CBM\\Models\\Ticket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T20:24:44.107Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

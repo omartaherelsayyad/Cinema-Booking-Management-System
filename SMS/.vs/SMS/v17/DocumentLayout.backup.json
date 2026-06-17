@@ -1,0 +1,392 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\karim\\source\\repos\\SMS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|c:\\users\\karim\\source\\repos\\sms\\sms\\repos\\studentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|solutionrelative:sms\\repos\\studentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|c:\\users\\karim\\source\\repos\\sms\\sms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|solutionrelative:sms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|c:\\users\\karim\\source\\repos\\sms\\sms\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|solutionrelative:sms\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|c:\\users\\karim\\source\\repos\\sms\\sms\\irepos\\istudentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|solutionrelative:sms\\irepos\\istudentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|c:\\users\\karim\\source\\repos\\sms\\sms\\dtos\\updatestudentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|solutionrelative:sms\\dtos\\updatestudentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|c:\\users\\karim\\source\\repos\\sms\\sms\\models\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|solutionrelative:sms\\models\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|c:\\users\\karim\\source\\repos\\sms\\sms\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|solutionrelative:sms\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|c:\\users\\karim\\source\\repos\\sms\\sms\\repos\\teacherrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|solutionrelative:sms\\repos\\teacherrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|c:\\users\\karim\\source\\repos\\sms\\sms\\models\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|solutionrelative:sms\\models\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|c:\\users\\karim\\source\\repos\\sms\\sms\\dtos\\getallstudentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|solutionrelative:sms\\dtos\\getallstudentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|c:\\users\\karim\\source\\repos\\sms\\sms\\dtos\\laptopdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|solutionrelative:sms\\dtos\\laptopdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|c:\\users\\karim\\source\\repos\\sms\\sms\\dtos\\teacherdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|solutionrelative:sms\\dtos\\teacherdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|c:\\users\\karim\\source\\repos\\sms\\sms\\dtos\\addnewstudentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|solutionrelative:sms\\dtos\\addnewstudentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|c:\\users\\karim\\source\\repos\\sms\\sms\\controllers\\teachercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|solutionrelative:sms\\controllers\\teachercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|c:\\users\\karim\\source\\repos\\sms\\sms\\controllers\\subjectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|solutionrelative:sms\\controllers\\subjectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|c:\\users\\karim\\source\\repos\\sms\\sms\\irepos\\isubjectrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|solutionrelative:sms\\irepos\\isubjectrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|c:\\users\\karim\\source\\repos\\sms\\sms\\models\\laptop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|solutionrelative:sms\\models\\laptop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|c:\\users\\karim\\source\\repos\\sms\\sms\\repos\\subjectrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|solutionrelative:sms\\repos\\subjectrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|c:\\users\\karim\\source\\repos\\sms\\sms\\irepos\\iteacherrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|solutionrelative:sms\\irepos\\iteacherrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|c:\\users\\karim\\source\\repos\\sms\\sms\\dtos\\getteacherwithsubjectdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|solutionrelative:sms\\dtos\\getteacherwithsubjectdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|c:\\users\\karim\\source\\repos\\sms\\sms\\dtos\\subjectdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|solutionrelative:sms\\dtos\\subjectdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|c:\\users\\karim\\source\\repos\\sms\\sms\\dtos\\addnewteacherdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|solutionrelative:sms\\dtos\\addnewteacherdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|c:\\users\\karim\\source\\repos\\sms\\sms\\dtos\\addnewsubjectdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47B9D8DE-462C-4C60-A1E2-79C9BEB32F92}|SMS\\SMS.csproj|solutionrelative:sms\\dtos\\addnewsubjectdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UpdateStudentDto.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\Dtos\\UpdateStudentDto.cs",
+              "RelativeDocumentMoniker": "SMS\\Dtos\\UpdateStudentDto.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\Dtos\\UpdateStudentDto.cs",
+              "RelativeToolTip": "SMS\\Dtos\\UpdateStudentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T20:03:00.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TeacherDto.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\Dtos\\TeacherDto.cs",
+              "RelativeDocumentMoniker": "SMS\\Dtos\\TeacherDto.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\Dtos\\TeacherDto.cs",
+              "RelativeToolTip": "SMS\\Dtos\\TeacherDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T17:02:45.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GetAllStudentDto.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\Dtos\\GetAllStudentDto.cs",
+              "RelativeDocumentMoniker": "SMS\\Dtos\\GetAllStudentDto.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\Dtos\\GetAllStudentDto.cs",
+              "RelativeToolTip": "SMS\\Dtos\\GetAllStudentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T17:02:13.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "SMS\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "SMS\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAwwD0AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T20:53:17.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Laptop.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\Models\\Laptop.cs",
+              "RelativeDocumentMoniker": "SMS\\Models\\Laptop.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\Models\\Laptop.cs",
+              "RelativeToolTip": "SMS\\Models\\Laptop.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T20:45:07.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LaptopDto.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\Dtos\\LaptopDto.cs",
+              "RelativeDocumentMoniker": "SMS\\Dtos\\LaptopDto.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\Dtos\\LaptopDto.cs",
+              "RelativeToolTip": "SMS\\Dtos\\LaptopDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T20:45:05.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "SMS\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\Models\\Student.cs",
+              "RelativeToolTip": "SMS\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T20:40:33.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AddNewStudentDto.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\Dtos\\AddNewStudentDto.cs",
+              "RelativeDocumentMoniker": "SMS\\Dtos\\AddNewStudentDto.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\Dtos\\AddNewStudentDto.cs",
+              "RelativeToolTip": "SMS\\Dtos\\AddNewStudentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T20:40:24.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IStudentRepo.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\IRepos\\IStudentRepo.cs",
+              "RelativeDocumentMoniker": "SMS\\IRepos\\IStudentRepo.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\IRepos\\IStudentRepo.cs",
+              "RelativeToolTip": "SMS\\IRepos\\IStudentRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T20:35:23.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentRepo.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\Repos\\StudentRepo.cs",
+              "RelativeDocumentMoniker": "SMS\\Repos\\StudentRepo.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\Repos\\StudentRepo.cs",
+              "RelativeToolTip": "SMS\\Repos\\StudentRepo.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAAAGYAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T20:35:08.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "SubjectDto.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\Dtos\\SubjectDto.cs",
+              "RelativeDocumentMoniker": "SMS\\Dtos\\SubjectDto.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\Dtos\\SubjectDto.cs",
+              "RelativeToolTip": "SMS\\Dtos\\SubjectDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T20:23:46.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "GetTeacherWithSubjectDto.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\Dtos\\GetTeacherWithSubjectDto.cs",
+              "RelativeDocumentMoniker": "SMS\\Dtos\\GetTeacherWithSubjectDto.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\Dtos\\GetTeacherWithSubjectDto.cs",
+              "RelativeToolTip": "SMS\\Dtos\\GetTeacherWithSubjectDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T20:23:14.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TeacherController.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\Controllers\\TeacherController.cs",
+              "RelativeDocumentMoniker": "SMS\\Controllers\\TeacherController.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\Controllers\\TeacherController.cs",
+              "RelativeToolTip": "SMS\\Controllers\\TeacherController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAADEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T20:20:22.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Teacher.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\Models\\Teacher.cs",
+              "RelativeDocumentMoniker": "SMS\\Models\\Teacher.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\Models\\Teacher.cs",
+              "RelativeToolTip": "SMS\\Models\\Teacher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T20:15:56.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AddNewTeacherDto.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\Dtos\\AddNewTeacherDto.cs",
+              "RelativeDocumentMoniker": "SMS\\Dtos\\AddNewTeacherDto.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\Dtos\\AddNewTeacherDto.cs",
+              "RelativeToolTip": "SMS\\Dtos\\AddNewTeacherDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T20:15:47.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TeacherRepo.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\Repos\\TeacherRepo.cs",
+              "RelativeDocumentMoniker": "SMS\\Repos\\TeacherRepo.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\Repos\\TeacherRepo.cs",
+              "RelativeToolTip": "SMS\\Repos\\TeacherRepo.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAACcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T20:13:44.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ITeacherRepo.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\IRepos\\ITeacherRepo.cs",
+              "RelativeDocumentMoniker": "SMS\\IRepos\\ITeacherRepo.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\IRepos\\ITeacherRepo.cs",
+              "RelativeToolTip": "SMS\\IRepos\\ITeacherRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T20:13:27.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\Program.cs",
+              "RelativeDocumentMoniker": "SMS\\Program.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\Program.cs",
+              "RelativeToolTip": "SMS\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAABEAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T20:12:15.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SubjectController.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\Controllers\\SubjectController.cs",
+              "RelativeDocumentMoniker": "SMS\\Controllers\\SubjectController.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\Controllers\\SubjectController.cs",
+              "RelativeToolTip": "SMS\\Controllers\\SubjectController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T20:10:24.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Subject.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\Models\\Subject.cs",
+              "RelativeDocumentMoniker": "SMS\\Models\\Subject.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\Models\\Subject.cs",
+              "RelativeToolTip": "SMS\\Models\\Subject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T20:07:49.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AddNewSubjectDto.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\Dtos\\AddNewSubjectDto.cs",
+              "RelativeDocumentMoniker": "SMS\\Dtos\\AddNewSubjectDto.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\Dtos\\AddNewSubjectDto.cs",
+              "RelativeToolTip": "SMS\\Dtos\\AddNewSubjectDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T20:07:44.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SubjectRepo.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\Repos\\SubjectRepo.cs",
+              "RelativeDocumentMoniker": "SMS\\Repos\\SubjectRepo.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\Repos\\SubjectRepo.cs",
+              "RelativeToolTip": "SMS\\Repos\\SubjectRepo.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAABEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T20:05:44.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ISubjectRepo.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\IRepos\\ISubjectRepo.cs",
+              "RelativeDocumentMoniker": "SMS\\IRepos\\ISubjectRepo.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\SMS\\SMS\\IRepos\\ISubjectRepo.cs",
+              "RelativeToolTip": "SMS\\IRepos\\ISubjectRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T20:05:19.228Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

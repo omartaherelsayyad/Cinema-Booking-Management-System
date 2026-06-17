@@ -1,0 +1,6 @@
+@BMS2_HostAddress = http://localhost:5193
+
+GET {{BMS2_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

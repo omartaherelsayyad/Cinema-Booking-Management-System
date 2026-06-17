@@ -1,0 +1,368 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\karim\\source\\repos\\HMS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D3E71AC2-0D83-4D46-8B37-F42B925CFE4A}|HMS\\HMS.csproj|c:\\users\\karim\\source\\repos\\hms\\hms\\repos\\staffrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3E71AC2-0D83-4D46-8B37-F42B925CFE4A}|HMS\\HMS.csproj|solutionrelative:hms\\repos\\staffrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3E71AC2-0D83-4D46-8B37-F42B925CFE4A}|HMS\\HMS.csproj|c:\\users\\karim\\source\\repos\\hms\\hms\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D3E71AC2-0D83-4D46-8B37-F42B925CFE4A}|HMS\\HMS.csproj|solutionrelative:hms\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3E71AC2-0D83-4D46-8B37-F42B925CFE4A}|HMS\\HMS.csproj|c:\\users\\karim\\source\\repos\\hms\\hms\\repos\\departmentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3E71AC2-0D83-4D46-8B37-F42B925CFE4A}|HMS\\HMS.csproj|solutionrelative:hms\\repos\\departmentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3E71AC2-0D83-4D46-8B37-F42B925CFE4A}|HMS\\HMS.csproj|c:\\users\\karim\\source\\repos\\hms\\hms\\repos\\guestrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3E71AC2-0D83-4D46-8B37-F42B925CFE4A}|HMS\\HMS.csproj|solutionrelative:hms\\repos\\guestrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3E71AC2-0D83-4D46-8B37-F42B925CFE4A}|HMS\\HMS.csproj|c:\\users\\karim\\source\\repos\\hms\\hms\\controllers\\guestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3E71AC2-0D83-4D46-8B37-F42B925CFE4A}|HMS\\HMS.csproj|solutionrelative:hms\\controllers\\guestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3E71AC2-0D83-4D46-8B37-F42B925CFE4A}|HMS\\HMS.csproj|c:\\users\\karim\\source\\repos\\hms\\hms\\controllers\\staffcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3E71AC2-0D83-4D46-8B37-F42B925CFE4A}|HMS\\HMS.csproj|solutionrelative:hms\\controllers\\staffcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3E71AC2-0D83-4D46-8B37-F42B925CFE4A}|HMS\\HMS.csproj|c:\\users\\karim\\source\\repos\\hms\\hms\\irepos\\iguestrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3E71AC2-0D83-4D46-8B37-F42B925CFE4A}|HMS\\HMS.csproj|solutionrelative:hms\\irepos\\iguestrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3E71AC2-0D83-4D46-8B37-F42B925CFE4A}|HMS\\HMS.csproj|c:\\users\\karim\\source\\repos\\hms\\hms\\dtos\\roomdtoforupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3E71AC2-0D83-4D46-8B37-F42B925CFE4A}|HMS\\HMS.csproj|solutionrelative:hms\\dtos\\roomdtoforupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3E71AC2-0D83-4D46-8B37-F42B925CFE4A}|HMS\\HMS.csproj|c:\\users\\karim\\source\\repos\\hms\\hms\\dtos\\roomdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3E71AC2-0D83-4D46-8B37-F42B925CFE4A}|HMS\\HMS.csproj|solutionrelative:hms\\dtos\\roomdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3E71AC2-0D83-4D46-8B37-F42B925CFE4A}|HMS\\HMS.csproj|c:\\users\\karim\\source\\repos\\hms\\hms\\dtos\\updateguestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3E71AC2-0D83-4D46-8B37-F42B925CFE4A}|HMS\\HMS.csproj|solutionrelative:hms\\dtos\\updateguestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3E71AC2-0D83-4D46-8B37-F42B925CFE4A}|HMS\\HMS.csproj|c:\\users\\karim\\source\\repos\\hms\\hms\\dtos\\addnewguestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3E71AC2-0D83-4D46-8B37-F42B925CFE4A}|HMS\\HMS.csproj|solutionrelative:hms\\dtos\\addnewguestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3E71AC2-0D83-4D46-8B37-F42B925CFE4A}|HMS\\HMS.csproj|c:\\users\\karim\\source\\repos\\hms\\hms\\models\\guest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3E71AC2-0D83-4D46-8B37-F42B925CFE4A}|HMS\\HMS.csproj|solutionrelative:hms\\models\\guest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3E71AC2-0D83-4D46-8B37-F42B925CFE4A}|HMS\\HMS.csproj|c:\\users\\karim\\source\\repos\\hms\\hms\\dtos\\addnewdepartmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3E71AC2-0D83-4D46-8B37-F42B925CFE4A}|HMS\\HMS.csproj|solutionrelative:hms\\dtos\\addnewdepartmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3E71AC2-0D83-4D46-8B37-F42B925CFE4A}|HMS\\HMS.csproj|c:\\users\\karim\\source\\repos\\hms\\hms\\models\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3E71AC2-0D83-4D46-8B37-F42B925CFE4A}|HMS\\HMS.csproj|solutionrelative:hms\\models\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3E71AC2-0D83-4D46-8B37-F42B925CFE4A}|HMS\\HMS.csproj|c:\\users\\karim\\source\\repos\\hms\\hms\\dtos\\getallguestsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3E71AC2-0D83-4D46-8B37-F42B925CFE4A}|HMS\\HMS.csproj|solutionrelative:hms\\dtos\\getallguestsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3E71AC2-0D83-4D46-8B37-F42B925CFE4A}|HMS\\HMS.csproj|c:\\users\\karim\\source\\repos\\hms\\hms\\dtos\\staffdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3E71AC2-0D83-4D46-8B37-F42B925CFE4A}|HMS\\HMS.csproj|solutionrelative:hms\\dtos\\staffdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3E71AC2-0D83-4D46-8B37-F42B925CFE4A}|HMS\\HMS.csproj|c:\\users\\karim\\source\\repos\\hms\\hms\\models\\staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3E71AC2-0D83-4D46-8B37-F42B925CFE4A}|HMS\\HMS.csproj|solutionrelative:hms\\models\\staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3E71AC2-0D83-4D46-8B37-F42B925CFE4A}|HMS\\HMS.csproj|c:\\users\\karim\\source\\repos\\hms\\hms\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3E71AC2-0D83-4D46-8B37-F42B925CFE4A}|HMS\\HMS.csproj|solutionrelative:hms\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3E71AC2-0D83-4D46-8B37-F42B925CFE4A}|HMS\\HMS.csproj|c:\\users\\karim\\source\\repos\\hms\\hms\\irepos\\istaffrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3E71AC2-0D83-4D46-8B37-F42B925CFE4A}|HMS\\HMS.csproj|solutionrelative:hms\\irepos\\istaffrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3E71AC2-0D83-4D46-8B37-F42B925CFE4A}|HMS\\HMS.csproj|c:\\users\\karim\\source\\repos\\hms\\hms\\irepos\\idepartmentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3E71AC2-0D83-4D46-8B37-F42B925CFE4A}|HMS\\HMS.csproj|solutionrelative:hms\\irepos\\idepartmentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3E71AC2-0D83-4D46-8B37-F42B925CFE4A}|HMS\\HMS.csproj|c:\\users\\karim\\source\\repos\\hms\\hms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3E71AC2-0D83-4D46-8B37-F42B925CFE4A}|HMS\\HMS.csproj|solutionrelative:hms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RoomDtoForUpdate.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\HMS\\HMS\\Dtos\\RoomDtoForUpdate.cs",
+              "RelativeDocumentMoniker": "HMS\\Dtos\\RoomDtoForUpdate.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\HMS\\HMS\\Dtos\\RoomDtoForUpdate.cs",
+              "RelativeToolTip": "HMS\\Dtos\\RoomDtoForUpdate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T20:44:58.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UpdateGuestDto.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\HMS\\HMS\\Dtos\\UpdateGuestDto.cs",
+              "RelativeDocumentMoniker": "HMS\\Dtos\\UpdateGuestDto.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\HMS\\HMS\\Dtos\\UpdateGuestDto.cs",
+              "RelativeToolTip": "HMS\\Dtos\\UpdateGuestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T20:43:52.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DepartmentRepo.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\HMS\\HMS\\Repos\\DepartmentRepo.cs",
+              "RelativeDocumentMoniker": "HMS\\Repos\\DepartmentRepo.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\HMS\\HMS\\Repos\\DepartmentRepo.cs",
+              "RelativeToolTip": "HMS\\Repos\\DepartmentRepo.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T20:24:49.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\HMS\\HMS\\appsettings.json",
+              "RelativeDocumentMoniker": "HMS\\appsettings.json",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\HMS\\HMS\\appsettings.json",
+              "RelativeToolTip": "HMS\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-25T20:19:23.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AddNewDepartmentDto.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\HMS\\HMS\\Dtos\\AddNewDepartmentDto.cs",
+              "RelativeDocumentMoniker": "HMS\\Dtos\\AddNewDepartmentDto.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\HMS\\HMS\\Dtos\\AddNewDepartmentDto.cs",
+              "RelativeToolTip": "HMS\\Dtos\\AddNewDepartmentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T00:16:11.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "StaffDto.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\HMS\\HMS\\Dtos\\StaffDto.cs",
+              "RelativeDocumentMoniker": "HMS\\Dtos\\StaffDto.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\HMS\\HMS\\Dtos\\StaffDto.cs",
+              "RelativeToolTip": "HMS\\Dtos\\StaffDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T23:14:50.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "GetAllGuestsDto.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\HMS\\HMS\\Dtos\\GetAllGuestsDto.cs",
+              "RelativeDocumentMoniker": "HMS\\Dtos\\GetAllGuestsDto.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\HMS\\HMS\\Dtos\\GetAllGuestsDto.cs",
+              "RelativeToolTip": "HMS\\Dtos\\GetAllGuestsDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T23:14:08.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StaffRepo.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\HMS\\HMS\\Repos\\StaffRepo.cs",
+              "RelativeDocumentMoniker": "HMS\\Repos\\StaffRepo.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\HMS\\HMS\\Repos\\StaffRepo.cs",
+              "RelativeToolTip": "HMS\\Repos\\StaffRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T22:28:33.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IStaffRepo.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\HMS\\HMS\\IRepos\\IStaffRepo.cs",
+              "RelativeDocumentMoniker": "HMS\\IRepos\\IStaffRepo.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\HMS\\HMS\\IRepos\\IStaffRepo.cs",
+              "RelativeToolTip": "HMS\\IRepos\\IStaffRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T22:26:54.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IDepartmentRepo.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\HMS\\HMS\\IRepos\\IDepartmentRepo.cs",
+              "RelativeDocumentMoniker": "HMS\\IRepos\\IDepartmentRepo.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\HMS\\HMS\\IRepos\\IDepartmentRepo.cs",
+              "RelativeToolTip": "HMS\\IRepos\\IDepartmentRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T22:18:06.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GuestController.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\HMS\\HMS\\Controllers\\GuestController.cs",
+              "RelativeDocumentMoniker": "HMS\\Controllers\\GuestController.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\HMS\\HMS\\Controllers\\GuestController.cs",
+              "RelativeToolTip": "HMS\\Controllers\\GuestController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAAAEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T22:16:35.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StaffController.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\HMS\\HMS\\Controllers\\StaffController.cs",
+              "RelativeDocumentMoniker": "HMS\\Controllers\\StaffController.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\HMS\\HMS\\Controllers\\StaffController.cs",
+              "RelativeToolTip": "HMS\\Controllers\\StaffController.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAACoAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T22:16:21.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\HMS\\HMS\\Controllers\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "HMS\\Controllers\\DepartmentController.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\HMS\\HMS\\Controllers\\DepartmentController.cs",
+              "RelativeToolTip": "HMS\\Controllers\\DepartmentController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAYwCAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T22:16:06.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\HMS\\HMS\\Program.cs",
+              "RelativeDocumentMoniker": "HMS\\Program.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\HMS\\HMS\\Program.cs",
+              "RelativeToolTip": "HMS\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T22:14:38.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Room.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\HMS\\HMS\\Models\\Room.cs",
+              "RelativeDocumentMoniker": "HMS\\Models\\Room.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\HMS\\HMS\\Models\\Room.cs",
+              "RelativeToolTip": "HMS\\Models\\Room.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T22:08:18.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RoomDto.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\HMS\\HMS\\Dtos\\RoomDto.cs",
+              "RelativeDocumentMoniker": "HMS\\Dtos\\RoomDto.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\HMS\\HMS\\Dtos\\RoomDto.cs",
+              "RelativeToolTip": "HMS\\Dtos\\RoomDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T22:08:16.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Staff.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\HMS\\HMS\\Models\\Staff.cs",
+              "RelativeDocumentMoniker": "HMS\\Models\\Staff.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\HMS\\HMS\\Models\\Staff.cs",
+              "RelativeToolTip": "HMS\\Models\\Staff.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T22:07:46.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Guest.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\HMS\\HMS\\Models\\Guest.cs",
+              "RelativeDocumentMoniker": "HMS\\Models\\Guest.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\HMS\\HMS\\Models\\Guest.cs",
+              "RelativeToolTip": "HMS\\Models\\Guest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T22:07:08.978Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AddNewGuestDto.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\HMS\\HMS\\Dtos\\AddNewGuestDto.cs",
+              "RelativeDocumentMoniker": "HMS\\Dtos\\AddNewGuestDto.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\HMS\\HMS\\Dtos\\AddNewGuestDto.cs",
+              "RelativeToolTip": "HMS\\Dtos\\AddNewGuestDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T22:07:05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GuestRepo.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\HMS\\HMS\\Repos\\GuestRepo.cs",
+              "RelativeDocumentMoniker": "HMS\\Repos\\GuestRepo.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\HMS\\HMS\\Repos\\GuestRepo.cs",
+              "RelativeToolTip": "HMS\\Repos\\GuestRepo.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAAABkAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T22:06:18.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IGuestRepo.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\HMS\\HMS\\IRepos\\IGuestRepo.cs",
+              "RelativeDocumentMoniker": "HMS\\IRepos\\IGuestRepo.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\HMS\\HMS\\IRepos\\IGuestRepo.cs",
+              "RelativeToolTip": "HMS\\IRepos\\IGuestRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T22:06:04.965Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,403 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\karim\\source\\repos\\BMS2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|c:\\users\\karim\\source\\repos\\bms2\\bms2\\controllers\\account\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|solutionrelative:bms2\\controllers\\account\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|c:\\users\\karim\\source\\repos\\bms2\\bms2\\repos\\accountrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|solutionrelative:bms2\\repos\\accountrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|c:\\users\\karim\\source\\repos\\bms2\\bms2\\irepos\\iaccountrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|solutionrelative:bms2\\irepos\\iaccountrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|c:\\users\\karim\\source\\repos\\bms2\\bms2\\repos\\bankcardrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|solutionrelative:bms2\\repos\\bankcardrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|c:\\users\\karim\\source\\repos\\bms2\\bms2\\models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|solutionrelative:bms2\\models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|c:\\users\\karim\\source\\repos\\bms2\\bms2\\dbcontextttttttttttttttttttt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|solutionrelative:bms2\\dbcontextttttttttttttttttttt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|c:\\users\\karim\\source\\repos\\bms2\\bms2\\dtos\\updateaccountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|solutionrelative:bms2\\dtos\\updateaccountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|c:\\users\\karim\\source\\repos\\bms2\\bms2\\dtos\\getaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|solutionrelative:bms2\\dtos\\getaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|c:\\users\\karim\\source\\repos\\bms2\\bms2\\dtos\\getcustomerbyid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|solutionrelative:bms2\\dtos\\getcustomerbyid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|c:\\users\\karim\\source\\repos\\bms2\\bms2\\dtos\\accountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|solutionrelative:bms2\\dtos\\accountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|c:\\users\\karim\\source\\repos\\bms2\\bms2\\controllers\\customer\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|solutionrelative:bms2\\controllers\\customer\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|c:\\users\\karim\\source\\repos\\bms2\\bms2\\irepos\\icustomerrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|solutionrelative:bms2\\irepos\\icustomerrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|c:\\users\\karim\\source\\repos\\bms2\\bms2\\irepos\\ibankcardrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|solutionrelative:bms2\\irepos\\ibankcardrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|c:\\users\\karim\\source\\repos\\bms2\\bms2\\dtos\\addaccountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|solutionrelative:bms2\\dtos\\addaccountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|c:\\users\\karim\\source\\repos\\bms2\\bms2\\repos\\customerrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|solutionrelative:bms2\\repos\\customerrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|c:\\users\\karim\\source\\repos\\bms2\\bms2\\dtos\\getallcustomers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|solutionrelative:bms2\\dtos\\getallcustomers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|c:\\users\\karim\\source\\repos\\bms2\\bms2\\dtos\\bankcarddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|solutionrelative:bms2\\dtos\\bankcarddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|c:\\users\\karim\\source\\repos\\bms2\\bms2\\dtos\\addcustomerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|solutionrelative:bms2\\dtos\\addcustomerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|c:\\users\\karim\\source\\repos\\bms2\\bms2\\dtos\\addbankcarddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|solutionrelative:bms2\\dtos\\addbankcarddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|c:\\users\\karim\\source\\repos\\bms2\\bms2\\controllers\\bankcard\\bankcardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|solutionrelative:bms2\\controllers\\bankcard\\bankcardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|c:\\users\\karim\\source\\repos\\bms2\\bms2\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|solutionrelative:bms2\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|c:\\users\\karim\\source\\repos\\bms2\\bms2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|solutionrelative:bms2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|c:\\users\\karim\\source\\repos\\bms2\\bms2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{84D27BAB-0B1D-44D2-8944-E345265EE07B}|BMS2\\BMS2.csproj|solutionrelative:bms2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 19,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UpdateAccountDto.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\DTOS\\UpdateAccountDto.cs",
+              "RelativeDocumentMoniker": "BMS2\\DTOS\\UpdateAccountDto.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\DTOS\\UpdateAccountDto.cs",
+              "RelativeToolTip": "BMS2\\DTOS\\UpdateAccountDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T20:41:13.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IBankCardRepo.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\IRepos\\IBankCardRepo.cs",
+              "RelativeDocumentMoniker": "BMS2\\IRepos\\IBankCardRepo.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\IRepos\\IBankCardRepo.cs",
+              "RelativeToolTip": "BMS2\\IRepos\\IBankCardRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T20:30:51.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GetAccount.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\DTOS\\GetAccount.cs",
+              "RelativeDocumentMoniker": "BMS2\\DTOS\\GetAccount.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\DTOS\\GetAccount.cs",
+              "RelativeToolTip": "BMS2\\DTOS\\GetAccount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T20:28:56.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AccountDto.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\DTOS\\AccountDto.cs",
+              "RelativeDocumentMoniker": "BMS2\\DTOS\\AccountDto.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\DTOS\\AccountDto.cs",
+              "RelativeToolTip": "BMS2\\DTOS\\AccountDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAgwAoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T20:37:54.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IAccountRepo.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\IRepos\\IAccountRepo.cs",
+              "RelativeDocumentMoniker": "BMS2\\IRepos\\IAccountRepo.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\IRepos\\IAccountRepo.cs",
+              "RelativeToolTip": "BMS2\\IRepos\\IAccountRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T20:22:39.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "BankCardController.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\Controllers\\BankCard\\BankCardController.cs",
+              "RelativeDocumentMoniker": "BMS2\\Controllers\\BankCard\\BankCardController.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\Controllers\\BankCard\\BankCardController.cs",
+              "RelativeToolTip": "BMS2\\Controllers\\BankCard\\BankCardController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T20:03:38.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Account.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\Models\\Account.cs",
+              "RelativeDocumentMoniker": "BMS2\\Models\\Account.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\Models\\Account.cs",
+              "RelativeToolTip": "BMS2\\Models\\Account.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T19:56:12.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "BMS2\\Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\Models\\Customer.cs",
+              "RelativeToolTip": "BMS2\\Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T19:24:33.635Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "GetAllCustomers.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\DTOS\\GetAllCustomers.cs",
+              "RelativeDocumentMoniker": "BMS2\\DTOS\\GetAllCustomers.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\DTOS\\GetAllCustomers.cs",
+              "RelativeToolTip": "BMS2\\DTOS\\GetAllCustomers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T19:23:26.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GetCustomerById.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\DTOS\\GetCustomerById.cs",
+              "RelativeDocumentMoniker": "BMS2\\DTOS\\GetCustomerById.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\DTOS\\GetCustomerById.cs",
+              "RelativeToolTip": "BMS2\\DTOS\\GetCustomerById.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T19:23:01.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\Controllers\\Customer\\CustomerController.cs",
+              "RelativeDocumentMoniker": "BMS2\\Controllers\\Customer\\CustomerController.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\Controllers\\Customer\\CustomerController.cs",
+              "RelativeToolTip": "BMS2\\Controllers\\Customer\\CustomerController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAACsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T19:18:58.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AccountRepo.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\Repos\\AccountRepo.cs",
+              "RelativeDocumentMoniker": "BMS2\\Repos\\AccountRepo.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\Repos\\AccountRepo.cs",
+              "RelativeToolTip": "BMS2\\Repos\\AccountRepo.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAAAEcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T05:59:07.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BankCardRepo.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\Repos\\BankCardRepo.cs",
+              "RelativeDocumentMoniker": "BMS2\\Repos\\BankCardRepo.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\Repos\\BankCardRepo.cs",
+              "RelativeToolTip": "BMS2\\Repos\\BankCardRepo.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T05:58:52.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CustomerRepo.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\Repos\\CustomerRepo.cs",
+              "RelativeDocumentMoniker": "BMS2\\Repos\\CustomerRepo.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\Repos\\CustomerRepo.cs",
+              "RelativeToolTip": "BMS2\\Repos\\CustomerRepo.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAB4AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T05:55:50.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ICustomerRepo.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\IRepos\\ICustomerRepo.cs",
+              "RelativeDocumentMoniker": "BMS2\\IRepos\\ICustomerRepo.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\IRepos\\ICustomerRepo.cs",
+              "RelativeToolTip": "BMS2\\IRepos\\ICustomerRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T05:55:43.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BankCardDto.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\DTOS\\BankCardDto.cs",
+              "RelativeDocumentMoniker": "BMS2\\DTOS\\BankCardDto.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\DTOS\\BankCardDto.cs",
+              "RelativeToolTip": "BMS2\\DTOS\\BankCardDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T05:55:38.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AddCustomerDto.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\DTOS\\AddCustomerDto.cs",
+              "RelativeDocumentMoniker": "BMS2\\DTOS\\AddCustomerDto.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\DTOS\\AddCustomerDto.cs",
+              "RelativeToolTip": "BMS2\\DTOS\\AddCustomerDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T05:55:30.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AddBankCardDto.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\DTOS\\AddBankCardDto.cs",
+              "RelativeDocumentMoniker": "BMS2\\DTOS\\AddBankCardDto.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\DTOS\\AddBankCardDto.cs",
+              "RelativeToolTip": "BMS2\\DTOS\\AddBankCardDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T05:55:29.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AddAccountDto.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\DTOS\\AddAccountDto.cs",
+              "RelativeDocumentMoniker": "BMS2\\DTOS\\AddAccountDto.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\DTOS\\AddAccountDto.cs",
+              "RelativeToolTip": "BMS2\\DTOS\\AddAccountDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T05:55:27.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\Controllers\\Account\\AccountController.cs",
+              "RelativeDocumentMoniker": "BMS2\\Controllers\\Account\\AccountController.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\Controllers\\Account\\AccountController.cs",
+              "RelativeToolTip": "BMS2\\Controllers\\Account\\AccountController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAAADgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T05:55:18.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\Program.cs",
+              "RelativeDocumentMoniker": "BMS2\\Program.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\Program.cs",
+              "RelativeToolTip": "BMS2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T05:55:14.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DbContextttttttttttttttttttt.cs",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\DbContextttttttttttttttttttt.cs",
+              "RelativeDocumentMoniker": "BMS2\\DbContextttttttttttttttttttt.cs",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\DbContextttttttttttttttttttt.cs",
+              "RelativeToolTip": "BMS2\\DbContextttttttttttttttttttt.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T05:55:11.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\appsettings.json",
+              "RelativeDocumentMoniker": "BMS2\\appsettings.json",
+              "ToolTip": "C:\\Users\\karim\\source\\repos\\BMS2\\BMS2\\appsettings.json",
+              "RelativeToolTip": "BMS2\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-12T05:55:09.129Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
